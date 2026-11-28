@@ -148,8 +148,4 @@ Thanks to the authors and contributors of these projects:
 
 Generative AI was used to produce the implementation, documentation, translations and icon. The mod does not use AI at runtime. Its source is available for review and contributions.
 
-## Contributing
-
-Fork this repository, commit your changes to a branch in your fork, and open a pull request against `main`. See the [contribution guide](CONTRIBUTING.md) for build and validation instructions.
-
-Display Model Optimizer was created and is maintained by **Nodelll**. Licensed under [MIT](LICENSE).
+Maintained by **Nodelll**. Licensed under [MIT](LICENSE).
