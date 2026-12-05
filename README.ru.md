@@ -6,7 +6,7 @@
 
 **Клиентская оптимизация отрисовки моделей display-сущностей в Minecraft.**
 
-[English](README.md) · [Скачать](https://github.com/Nodelll/display-model-optimizer/releases) · [Сообщить об ошибке](https://github.com/Nodelll/display-model-optimizer/issues) · [Сборки](https://github.com/Nodelll/display-model-optimizer/actions)
+[English](README.md) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/display-model-optimizer) · [Modrinth](https://modrinth.com/mod/display-model-optimizer) · [Релизы GitHub](https://github.com/Nodelll/display-model-optimizer/releases) · [Сообщить об ошибке](https://github.com/Nodelll/display-model-optimizer/issues) · [Сборки](https://github.com/Nodelll/display-model-optimizer/actions)
 
 Display Model Optimizer сокращает повторную работу при отрисовке `item_display` и `block_display`. Мод подходит для декораций, кастомной мебели, витрин и других мест с большим количеством моделей в одиночных мирах и на серверах.
 
