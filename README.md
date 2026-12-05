@@ -6,7 +6,7 @@
 
 **Client-side rendering optimization for Minecraft display models.**
 
-[Русский](README.ru.md) · [Download](https://github.com/Nodelll/display-model-optimizer/releases) · [Report a bug](https://github.com/Nodelll/display-model-optimizer/issues) · [Build status](https://github.com/Nodelll/display-model-optimizer/actions)
+[Русский](README.ru.md) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/display-model-optimizer) · [Modrinth](https://modrinth.com/mod/display-model-optimizer) · [GitHub Releases](https://github.com/Nodelll/display-model-optimizer/releases) · [Report a bug](https://github.com/Nodelll/display-model-optimizer/issues) · [Build status](https://github.com/Nodelll/display-model-optimizer/actions)
 
 Display Model Optimizer reduces repeated rendering work for `item_display` and `block_display` entities. It is designed for decorative builds, custom furniture, showcases and other areas containing many display models, in singleplayer or on servers.
 
